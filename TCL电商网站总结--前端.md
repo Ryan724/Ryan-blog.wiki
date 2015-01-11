@@ -18,7 +18,7 @@
  基础设施都是源自Alare框架基础实现([戳进来](https://github.com/aralejs/widget/wiki/Base-&-Widget-%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B))，目的是为了制造Widget，
  >   Widget 是 UI 组件的基础类, 约定了组件的基本生命周期. 继承自 Base, 拥有 Base 的一切功能外, 还提供了其他一些通用功能. Widget 组件具有四个要素: 描述状态的 attribute 和 property, 描述行为的 event 和 method.
  
- 有一套完整的生命周期, 控制着组件从创建, 到正式渲染, 再到销毁的整个过程.
+ 有一套完整的生命周期, 控制着组件从创建, 到正式渲染, 再到销毁的整个过程.    
 
 UIFrame和Alare不同的是，它有自己的一套UI组件,工具组件！
 
