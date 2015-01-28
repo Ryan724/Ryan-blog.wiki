@@ -146,10 +146,10 @@ define(function(require, exports, module) {
 		
 ####给界面怎么添加组件
 两种方式：
-1. 使用`data-widget`属性 
+1.使用`data-widget`属性 
 	 >  每个页面会引进`<script src="sea.js" data-config="global.js" data-main="main.js"></script>` main.js当中会加`seajs.use(['api','layout','autoRender','const'])`自动引用几个模块 ，其中autoRender组件负责解析data-widget属性，寻找组件库中相应的组件进行加载
 
-2. js代码里指定添加位置
+2.js代码里指定添加位置
 			例如，form组件中给renderTo设值
 ##Q&A
 
@@ -159,6 +159,7 @@ define(function(require, exports, module) {
 ------
 **问：TCL电商网站是做什么的？**
 答：综合各个渠道销售（线上京东，淘宝等，线下直营店，加盟店），统一审批，发货！
+
 **问：我做了哪些部分？**
 答：  主要从两方面说：
 1. UIFrame框架的维护
