@@ -19,7 +19,7 @@ UIFrame和Alare不同的是，它有自己的一套UI组件,工具组件！
 ###seaJs帮助我们做了什么
 _**帮助我们处理组件加载和管理**_
 首先看下传统情况下我们用script标签怎么加载一个js文件的
-![Alt text](./传统加载.png)
+![Alt text](https://raw.githubusercontent.com/Ryan724/Ryan-blog/master/image/%E4%BC%A0%E7%BB%9F%E5%8A%A0%E8%BD%BD.png)
 **所带来的问题**：
 1. 很长的script列表
 2.  复杂的依赖关系
@@ -92,7 +92,7 @@ define(function(require,exports,module){
 > -		功能组件：表格组件，按钮组件，菜单组件，弹出框组件等等
 > -		业务组件：页面头，尾组件，物流查询组件等等
 ####组件架构图
-![Alt text](./图片2.png)
+![Alt text](https://raw.githubusercontent.com/Ryan724/Ryan-blog/master/image/%E7%BB%84%E4%BB%B6%E6%9E%B6%E6%9E%84.png)
 
 组件特点：
 1. 通过seajs语法来定义组件，组件中定义提供给外界的访问接口
@@ -101,7 +101,7 @@ define(function(require,exports,module){
 ####组件的开发
 #####组件目录结构（标准的UIFrame组件）
 一个业务组件基本上包括:js,tpl，css，img四部分。组织结构如下图所示：
-![Alt text](./图片3.png)
+![Alt text](https://raw.githubusercontent.com/Ryan724/Ryan-blog/master/image/%E7%BB%84%E4%BB%B6%E7%9B%AE%E5%BD%95.png)
 example.html用来**测试组件**的
 example.jpg是组件的**实现效果**
 gridpage.js是构建**组件的核**心，从基础组件扩展而来，通过加载数据，渲染页面实现组件。
@@ -126,7 +126,7 @@ define(function(require, exports, module) {
    上述代码引入了一个基本的表格组件需要依赖基础组件，模板和css样式。
 **扩展widget组件**
 下图是widget的生命周期
-![Alt text](./widget.png)
+![Alt text](https://raw.githubusercontent.com/Ryan724/Ryan-blog/master/image/widget.png)
 >   widget.js是组件开发的核心组件任何组件都直接或者间接的调用此组件进行绘制页面，该组件引用了handlebars组件实现对组件模板的加载数据的装配，该组件主要包括初始化公共参数，初始化特有参数，加载数据，把组装好的元素渲染到页面中，绑定事件监听。
 
  **加载数据，渲染界面**	
