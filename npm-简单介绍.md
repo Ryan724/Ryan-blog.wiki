@@ -8,25 +8,37 @@
 我的理解就是，npm就是资源池的管理器，你可以给这个池子里面通过npm添加资源，也可以通过npm来获取池子里面的资源
 
 ##npm的安装、卸载、升级、配置
+
 ##npm的使用：package的安装、卸载、升级、查看、搜索、发布
 
 **npm install -gd [package name]**
+
 **npm update  [package name]，npm uninstall  [package name]**
+
 **npm list, npm -g list**
+
 **npm search**
-**npm run**  
-> 用来前端文件，压缩，合并等
+
+**npm run** 
+ 
+>- 用来前端文件，压缩，合并等
+
 **npm link**
+
 >- 为了理解npm link，请设想这样一个场景。你开发了一个模块myModule，目录为src/myModule，你自己的项目myProject要用到这个模块，项目目录为src/myProject。每一次，你更新myModule，就要用npm publish命令发布，然后切换到项目目录，使用npm update更新模块。这样显然很不方便，如果我们可以从项目目录建立一个符号链接，直接连到模块目录，就省去了中间步骤，项目可以直接使用最新版的模块
 >- 避免依赖文件修改，重复publish 和 update
+
 **npm publish**
+
 > 设定个人信息， 申请用户名  （这些存在~/.npmrc文件之中）
 > npm模块遵循CommonJS规范，
 > 须有package.json，最好再来一个README。md说明文本
 > 在文件夹中 npm publish
 
 ##package.json：包描述信息
+
 描述name,version， dependencies, devDependcies等等
+
 ```javascript
 {
   "name": "keyutils",
