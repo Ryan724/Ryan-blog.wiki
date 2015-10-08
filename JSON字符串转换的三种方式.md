@@ -1,8 +1,9 @@
 #JSON字符串转换的三种方式
-@(JavaScript)[笔记]
+
 json字符串
+
 `{ "prop": "val" }` 是个合法的JSON，
-`{ prop: "val" }`和`{ 'prop': 'val' }`是不合法的JSON
+`{ prop: "val" }` 和 `{ 'prop': 'val' }` 是不合法的JSON
 ##解析JSON的三种方式
 ```javascript
 var jsonObj = eval("("+ jsonStr+")") 
