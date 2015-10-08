@@ -10,11 +10,15 @@ var jsonObj = (new Function("return " + jsonStr))();
 var jsonObj = JSON.parse(jsonStr)
 ```
 三种方式使用差异，性能差异
-|方式|安全 |效率|是否有合法性要求
-|:---|:---|:---|:---
-|parse|安全|高|有
-|new Function|不安全|低，不稳定|无
-|eval|不安全|低，不稳定|无
+
+<table>
+<tbody>
+<tr><td><em>方式</em></td><td><em>安全</em></td><td><em>效率</em></td><td><em>是否有合法性要求</em></td></tr>
+<tr><td> parse</td><td> 安全 </td><td> 高 </td><td> 有</tr>
+<tr><td> new Function</td><td> 不安全 </td><td> 低，不稳定 </td><td> 无</tr>
+<tr><td> eval </td><td> 不安全 </td><td> 低，不稳定 </td><td> 无</tr>
+</tbody>
+</table>
 ##安全性检验代码
 ```javascript
 var value = 1;
