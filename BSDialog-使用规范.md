@@ -41,17 +41,24 @@
                 this.dialogView=null;
             });
 ```
-最终显示：
+最终显示：....
 
 配置参数：
+
   `icon`:*（string）* dialog类型决定是否有图标，以及图标类型,默认为`common`,`common`普通类型,不带图标
   其他可选项`sigh`,`message`,`email`,`video`,`success`,`task`
   `title`:*(string)* 设置dialog的头，可以使文字，空格
+
   `content`:*(string/object)* dialog内容，支持字符串和View类型
+
   `buttons`:*(object:{})* 设置dialog底部按钮组，默认为空。需要传入数组类型参数，每项为一个btn对象，现在支持设定：`name`、`id`、`type`、`eventName`
+
   `isDrag`:*(Boolean:true)* 是否支持拖拽
+
   `moveDown`:*(Boolean:false)*向下移动，从目标位置上方100px，渐变移动到目标位置
+
   `position`:*(string)*dialog出现在界面的位置，现在只支持`right_bottom`,不设置出现在屏幕可视区域中心
+
    `simpleModal`:*(object)*对蒙版的配置，现在支持配置参数：`modal`,`minWidth`,`maxWidth`,`minHeight`,`maxHeight`
   
 
